@@ -156,3 +156,5 @@ This project is free to use for learning and portfolio purposes. Happy coding! ð
 # TravelGo-using-HTML-CSS-JS
 # TravelGo-using-HTML-CSS-JS
 # TravelGo-using-HTML-CSS-JS
+# TravelGo-using-HTML-CSS-JS
+# TravelGO-using-HTML-CSS-JS
