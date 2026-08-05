@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TravelGo - Explore the world with our amazing travel packages, popular destinations, and expert guides." />
+  <title>TravelGo | Explore The World</title>
+
+<!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loading-screen" class="loading-screen" aria-hidden="true">
+    <div class="loader">
+      <div class="loader-circle"></div>
+      <p>Loading TravelGo...</p>
+    </div>
+  </div>
+
+  <!-- ===================== SCROLL PROGRESS BAR ===================== -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Main navigation">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <span class="logo-icon">✈️</span>
+        <span class="logo-text">Travel<span>Go</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#destinations" class="nav-link">Destinations</a></li>
+        <li><a href="#packages" class="nav-link">Packages</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <!-- Dark mode toggle inside mobile menu -->
+        <li class="nav-toggle-mobile">
+          <button class="dark-toggle" id="dark-toggle-mobile" aria-label="Toggle dark mode">🌙</button>
+        </li>
+      </ul>
+
+      <!-- Navbar Right Controls -->
+      <div class="nav-actions">
+        <button class="dark-toggle" id="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+        <a href="#packages" class="btn btn-primary btn-book">Book Now</a>
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title reveal">Explore The World With <span>TravelGo</span></h1>
+        <p class="hero-subtitle reveal">
+          Discover breathtaking destinations, unforgettable experiences, and the best travel packages — all in one place. Your journey begins here.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#destinations" class="btn btn-primary btn-animated">🔍 Search Destinations</a>
+          <a href="#about" class="btn btn-outline btn-animated">Learn More</a>
+        </div>
+      </div>
+      <!-- Scroll down indicator -->
+      <a href="#destinations" class="scroll-down" aria-label="Scroll down">↓</a>
+    </section>
+
+    <!-- ===================== POPULAR DESTINATIONS ===================== -->
+    <section id="destinations" class="destinations section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Popular Destinations</h2>
+          <p>Handpicked places loved by travelers around the globe</p>
+        </div>
+
+        <!-- Destination Search Filter -->
+        <div class="search-filter reveal">
+          <input type="text" id="destination-search" placeholder="🔍 Search destinations..." aria-label="Search destinations" />
+        </div>
+
+        <div class="card-grid" id="destination-grid">
+          <!-- Destination Card 1 -->
+          <article class="card destination-card reveal" data-name="Bali">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/bali/400/260" alt="Bali tropical beach with palm trees" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>Bali</h3>
+              <p class="country">🇮🇩 Indonesia</p>
+              <p class="description">Beautiful beaches, lush rice terraces, and vibrant culture await you.</p>
+              <div class="card-meta">
+                <span class="price">$1,299</span>
+                <span class="rating">⭐ 4.8</span>
+              </div>
+              <button class="btn btn-primary btn-block book-package-btn">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Destination Card 2 -->
+          <article class="card destination-card reveal" data-name="Paris">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/paris/400/260" alt="Paris city with Eiffel Tower" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>Paris</h3>
+              <p class="country">🇫🇷 France</p>
+              <p class="description">The city of love, art, and iconic landmarks like the Eiffel Tower.</p>
+              <div class="card-meta">
+                <span class="price">$1,899</span>
+                <span class="rating">⭐ 4.9</span>
+              </div>
+              <button class="btn btn-primary btn-block book-package-btn">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Destination Card 3 -->
+          <article class="card destination-card reveal" data-name="Santorini">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/santorini/400/260" alt="Santorini white buildings by the sea" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>Santorini</h3>
+              <p class="country">🇬🇷 Greece</p>
+              <p class="description">Stunning sunsets, white-washed houses, and crystal-clear waters.</p>
+              <div class="card-meta">
+                <span class="price">$1,599</span>
+                <span class="rating">⭐ 4.7</span>
+              </div>
+              <button class="btn btn-primary btn-block book-package-btn">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Destination Card 4 -->
+          <article class="card destination-card reveal" data-name="Tokyo">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/tokyo/400/260" alt="Tokyo modern city skyline" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>Tokyo</h3>
+              <p class="country">🇯🇵 Japan</p>
+              <p class="description">A perfect blend of ancient tradition and futuristic innovation.</p>
+              <div class="card-meta">
+                <span class="price">$2,199</span>
+                <span class="rating">⭐ 4.9</span>
+              </div>
+              <button class="btn btn-primary btn-block book-package-btn">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Destination Card 5 -->
+          <article class="card destination-card reveal" data-name="Maldives">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/maldives/400/260" alt="Maldives overwater bungalows" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>Maldives</h3>
+              <p class="country">🇲🇻 Maldives</p>
+              <p class="description">Luxurious overwater villas and turquoise lagoons for ultimate relaxation.</p>
+              <div class="card-meta">
+                <span class="price">$2,599</span>
+                <span class="rating">⭐ 4.8</span>
+              </div>
+              <button class="btn btn-primary btn-block book-package-btn">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Destination Card 6 -->
+          <article class="card destination-card reveal" data-name="New York">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/newyork/400/260" alt="New York City skyline" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>New York</h3>
+              <p class="country">🇺🇸 USA</p>
+              <p class="description">The city that never sleeps, full of energy, culture, and skyscrapers.</p>
+              <div class="card-meta">
+                <span class="price">$1,799</span>
+                <span class="rating">⭐ 4.6</span>
+              </div>
+              <button class="btn btn-primary btn-block book-package-btn">Book Now</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRAVEL PACKAGES ===================== -->
+    <section id="packages" class="packages section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Travel Packages</h2>
+          <p>Choose the perfect plan for your next adventure</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Package 1: Basic -->
+          <article class="pricing-card reveal">
+            <h3 class="package-name">Basic</h3>
+            <div class="package-price">$499<span>/person</span></div>
+            <ul class="package-features">
+              <li>✅ 5 Days</li>
+              <li>🏨 3-Star Hotel</li>
+              <li>✈️ Flight Not Included</li>
+              <li>🍽️ Breakfast & Dinner</li>
+            </ul>
+            <button class="btn btn-primary btn-block book-contact-btn">Book Now</button>
+          </article>
+
+          <!-- Package 2: Standard (Featured) -->
+          <article class="pricing-card featured reveal">
+            <span class="badge">Most Popular</span>
+            <h3 class="package-name">Standard</h3>
+            <div class="package-price">$899<span>/person</span></div>
+            <ul class="package-features">
+              <li>✅ 7 Days</li>
+              <li>🏨 4-Star Hotel</li>
+              <li>✈️ Flight Included</li>
+              <li>🍽️ All Meals</li>
+            </ul>
+            <button class="btn btn-primary btn-block book-contact-btn">Book Now</button>
+          </article>
+
+          <!-- Package 3: Premium -->
+          <article class="pricing-card reveal">
+            <h3 class="package-name">Premium</h3>
+            <div class="package-price">$1,499<span>/person</span></div>
+            <ul class="package-features">
+              <li>✅ 10 Days</li>
+              <li>🏨 5-Star Luxury Hotel</li>
+              <li>✈️ Flight Included</li>
+              <li>🍽️ All Meals + Spa</li>
+            </ul>
+            <button class="btn btn-primary btn-block book-contact-btn">Book Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section id="why-us" class="why-us section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Why Choose Us</h2>
+          <p>We make your travel dreams come true with care and expertise</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon">💰</div>
+            <h3>Best Price</h3>
+            <p>We guarantee the most competitive prices with no hidden fees.</p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon">🛡️</div>
+            <h3>Safe Travel</h3>
+            <p>Your safety is our priority with insured trips and secure bookings.</p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon">📞</div>
+            <h3>24/7 Support</h3>
+            <p>Our support team is available around the clock to assist you anytime.</p>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon">🧭</div>
+            <h3>Expert Guides</h3>
+            <p>Travel with certified local guides who know every hidden gem.</p>
+          </article>
+        </div>
+
+        <!-- Animated Counters -->
+        <div class="counters reveal">
+          <div class="counter-box">
+            <span class="counter" data-target="250">0</span><span class="plus">+</span>
+            <p>Destinations</p>
+          </div>
+          <div class="counter-box">
+            <span class="counter" data-target="12000">0</span><span class="plus">+</span>
+            <p>Happy Travelers</p>
+          </div>
+          <div class="counter-box">
+            <span class="counter" data-target="15">0</span><span class="plus">+</span>
+            <p>Years Experience</p>
+          </div>
+          <div class="counter-box">
+            <span class="counter" data-target="98">0</span><span class="plus">%</span>
+            <p>Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="https://picsum.photos/seed/about/600/500" alt="Travelers exploring a beautiful destination" loading="lazy" />
+          </div>
+          <div class="about-content reveal">
+            <div class="section-heading left">
+              <h2>About TravelGo</h2>
+              <p>Your trusted travel partner since 2009</p>
+            </div>
+            <p class="about-text">
+              TravelGo is a modern travel agency dedicated to crafting unforgettable journeys. From exotic beaches to vibrant cities, we help travelers explore the world with ease, comfort, and confidence.
+            </p>
+            <div class="about-mission">
+              <h3>🎯 Our Mission</h3>
+              <p>To make world-class travel accessible, affordable, and enjoyable for everyone.</p>
+            </div>
+            <div class="about-vision">
+              <h3>🔭 Our Vision</h3>
+              <p>To become the world's most loved and trusted travel partner.</p>
+            </div>
+            <button class="btn btn-primary btn-animated" id="read-more-btn">Read More</button>
+            <p id="read-more-text" class="read-more-text hidden">
+              We believe every journey tells a story. Our team of passionate explorers handpicks each destination and crafts itineraries that balance adventure, relaxation, and culture — ensuring you return home with memories that last a lifetime.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>What Our Travelers Say</h2>
+          <p>Real experiences from our happy customers</p>
+        </div>
+
+        <div class="slider" id="slider">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card slide reveal">
+            <div class="testimonial-header">
+              <img src="https://picsum.photos/seed/person1/80/80" alt="Avatar of Sarah Johnson" class="avatar" loading="lazy" />
+              <div>
+                <h3>Sarah Johnson</h3>
+                <p class="country">🇺🇸 USA</p>
+              </div>
+            </div>
+            <p class="review">"TravelGo made our honeymoon in Bali absolutely magical! Every detail was perfect from start to finish."</p>
+            <div class="stars">★★★★★</div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card slide reveal">
+            <div class="testimonial-header">
+              <img src="https://picsum.photos/seed/person2/80/80" alt="Avatar of Marco Rossi" class="avatar" loading="lazy" />
+              <div>
+                <h3>Marco Rossi</h3>
+                <p class="country">🇮🇹 Italy</p>
+              </div>
+            </div>
+            <p class="review">"The best travel agency I've ever used. The 24/7 support gave me total peace of mind throughout my trip."</p>
+            <div class="stars">★★★★★</div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card slide reveal">
+            <div class="testimonial-header">
+              <img src="https://picsum.photos/seed/person3/80/80" alt="Avatar of Aisha Khan" class="avatar" loading="lazy" />
+              <div>
+                <h3>Aisha Khan</h3>
+                <p class="country">🇮🇳 India</p>
+              </div>
+            </div>
+            <p class="review">"Our family trip to Tokyo was unforgettable. Expert guides and flawless planning. Highly recommended!"</p>
+            <div class="stars">★★★★★</div>
+          </article>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn" id="prev-btn" aria-label="Previous testimonial">←</button>
+          <button class="slider-btn" id="next-btn" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery" class="gallery section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Travel Gallery</h2>
+          <p>A glimpse of the beautiful places we take you to</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g1/400/300" alt="Beautiful mountain landscape" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g2/400/300" alt="Tropical beach paradise" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g3/400/300" alt="Historic ancient temple" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g4/400/300" alt="City skyline at sunset" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g5/400/300" alt="Desert sand dunes" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g6/400/300" alt="Snow-capped mountain peak" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g7/400/300" alt="Waterfall in lush forest" loading="lazy" /></figure>
+          <figure class="gallery-item reveal"><img src="https://picsum.photos/seed/g8/400/300" alt="Colorful street market" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section id="newsletter" class="newsletter section">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <h2>📩 Subscribe to Our Newsletter</h2>
+          <p>Get exclusive deals and travel tips straight to your inbox</p>
+          <form id="newsletter-form" novalidate>
+            <input type="email" id="newsletter-email" placeholder="Enter your email" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary btn-animated">Subscribe</button>
+          </form>
+          <p id="newsletter-msg" class="form-msg"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ACCORDION ===================== -->
+    <section id="faq" class="faq section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything you need to know before booking</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How do I book a trip? <span class="faq-icon">+</span></button>
+            <div class="faq-answer">
+              <p>Simply choose your destination or package and click "Book Now". Fill out the contact form and our team will reach out to confirm your booking.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Are flights included in the packages? <span class="faq-icon">+</span></button>
+            <div class="faq-answer">
+              <p>It depends on the package. The Standard and Premium packages include flights, while the Basic package does not. You can always add flights as an extra.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Can I customize my itinerary? <span class="faq-icon">+</span></button>
+            <div class="faq-answer">
+              <p>Absolutely! Our expert team can tailor any package to suit your preferences, budget, and travel dates. Contact us for a personalized quote.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What is your cancellation policy? <span class="faq-icon">+</span></button>
+            <div class="faq-answer">
+              <p>We offer free cancellation up to 30 days before departure. After that, a small percentage fee applies. See our full terms for details.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Contact Us</h2>
+          <p>Have a question or ready to book? Get in touch!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info reveal">
+            <h3>Get In Touch</h3>
+            <p><span class="icon">📍</span> 123 Travel Street, New York, NY</p>
+            <p><span class="icon">📧</span> info@travelgo.com</p>
+            <p><span class="icon">📞</span> +1 (555) 123-4567</p>
+            <p><span class="icon">🕒</span> Mon - Sat: 9:00 AM - 6:00 PM</p>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contact-form" class="contact-form reveal" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+              <small class="error" id="name-error"></small>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                <small class="error" id="email-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" required />
+                <small class="error" id="phone-error"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="destination">Destination</label>
+              <select id="destination" name="destination" required>
+                <option value="">Select a destination</option>
+                <option value="Bali">Bali</option>
+                <option value="Paris">Paris</option>
+                <option value="Santorini">Santorini</option>
+                <option value="Tokyo">Tokyo</option>
+                <option value="Maldives">Maldives</option>
+                <option value="New York">New York</option>
+              </select>
+              <small class="error" id="destination-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your travel plans..." required></textarea>
+              <small class="error" id="message-error"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-animated">Send Message ✈️</button>
+            <p id="form-success" class="form-msg"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+<!-- Footer Logo -->
+        <div class="footer-about">
+          <a href="#home" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-plane-departure"></i></span>
+            <span class="logo-text">Travel<span>Go</span></span>
+          </a>
+          <p>Your trusted travel partner for unforgettable adventures around the world.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+<!-- Contact Info -->
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <p><i class="fa-solid fa-location-dot"></i> 123 Travel Street, NY</p>
+          <p><i class="fa-solid fa-envelope"></i> info@travelgo.com</p>
+          <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> TravelGo. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP BUTTON ===================== -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- ===================== FLOATING WHATSAPP BUTTON (UI Only) ===================== -->
+  <a href="#" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
